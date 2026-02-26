@@ -1,0 +1,7 @@
+mcp
+mistralai
+python-dotenv
+mysql-connector-python
+neo4j
+certifi
+uvicorn
